@@ -1,0 +1,1 @@
+Adobe Texture Format file documentation.
